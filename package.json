@@ -1,0 +1,13 @@
+{
+  "name": "vennela-pelli",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "standalone": "node scripts/standalone.mjs",
+    "test": "node --test scene/budget.test.mjs scene/ripples.test.mjs scripts/project.test.mjs",
+    "build": "esbuild scene/royal.js --bundle --minify --target=es2020 --legal-comments=inline --outfile=dist/royal.min.js"
+  },
+  "dependencies": {"three":"0.174.0"},
+  "devDependencies":{"esbuild":"0.25.5"}
+}
